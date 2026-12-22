@@ -1,0 +1,46 @@
+{
+  "title": "Asia",
+  "sections": [
+    {
+      "type": "backlink",
+      "text": "← Back to All Itineraries",
+      "link": "/travel-guides/around-the-world"
+    },
+    {
+      "type": "header",
+      "title": "Explore Asia Itineraries",
+      "style": "banner",
+      "text": "Choose a region below to browse curated 3, 7, 10, and 15-day travel plans complete with day-by-day highlights, best seasons, and 4-star hotel & transport budgets."
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🕌",
+          "badge": "4 Sectors + Nepal",
+          "title": "India & Nepal",
+          "link": "/travel-guides/around-the-world/asia/india-nepal",
+          "linkText": "View India & Nepal →",
+          "text": "Explore North, South, East, and West India—from the Taj Mahal, Rajasthan, and Kerala backwaters to Kutch—plus Himalayan escapes in Nepal."
+        },
+        {
+          "icon": "🌴",
+          "badge": "Culture & Cities",
+          "title": "Southeast Asia",
+          "link": "/travel-guides/around-the-world/asia/southeast-asia",
+          "linkText": "View Southeast Asia →",
+          "text": "Discover vibrant street food, ancient temples, and modern skylines across Thailand, Vietnam, Singapore, Malaysia, Cambodia, and Bali."
+        },
+        {
+          "icon": "🏯",
+          "badge": "Tradition & Tech",
+          "title": "East Asia",
+          "link": "/travel-guides/around-the-world/asia/east-asia",
+          "linkText": "View East Asia →",
+          "text": "Experience cherry blossoms, bullet trains, and rich heritage across Japan, South Korea, Hong Kong, and Taiwan."
+        }
+      ]
+    }
+  ]
+}

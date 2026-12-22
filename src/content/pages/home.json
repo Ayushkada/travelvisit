@@ -1,0 +1,75 @@
+{
+  "title": "Home",
+  "sections": [
+    {
+      "type": "header",
+      "pill": "TravelVisit.ca",
+      "title": "Before You Travel, Visit TravelVisit.",
+      "tagline": "Everything you need. All in one place.",
+      "text": "Find essential travel information—day-by-day itineraries, railways & car rentals, airline check-in, cruise guides, insurance, and passport & visa FAQs—without searching dozens of websites.",
+      "style": "hero",
+      "buttons": [
+        {
+          "text": "Explore Travel Guides",
+          "link": "/travel-guides"
+        },
+        {
+          "text": "Call 647-981-9070",
+          "link": "tel:6479819070"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🗺️",
+          "title": "Day-by-Day Itineraries",
+          "link": "/travel-guides",
+          "linkText": "Open Travel Guides →",
+          "text": "Practical sightseeing plans, daily schedules, and travel budgets around the world."
+        },
+        {
+          "icon": "✈️",
+          "title": "Airline Check-In & Reviews",
+          "link": "/airline",
+          "linkText": "Open Airline Tools →",
+          "text": "Direct airline check-in links, baggage rules, seat maps, and traveler reviews."
+        },
+        {
+          "icon": "🚢",
+          "title": "Cruise Guides",
+          "link": "/cruises",
+          "linkText": "Explore Cruises →",
+          "text": "Cruise types, regional comparisons, embarkation reminders, and booking tips."
+        },
+        {
+          "icon": "🚆",
+          "title": "Train Travel & Car Rentals",
+          "link": "/train-travel-car-rentals-",
+          "linkText": "View Transport Links →",
+          "text": "VIA Rail Canada, RailYatri, Rail Europe, Uber, Grab, and trusted car rental links."
+        },
+        {
+          "icon": "🛂",
+          "title": "Passport & Visa FAQ",
+          "link": "/faq",
+          "linkText": "Read Travel FAQ →",
+          "text": "Essential immigration, Indian visa, OCI, UK transit, and departure checklists."
+        },
+        {
+          "icon": "🛡️",
+          "title": "Travel Insurance",
+          "link": "/insurance",
+          "linkText": "View Insurance →",
+          "text": "Insurance resources and coverage options to protect your trip before you depart."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need help choosing a destination or custom tour? Call us at [647-981-9070](tel:6479819070)"
+    }
+  ]
+}

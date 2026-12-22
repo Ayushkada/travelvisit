@@ -1,0 +1,46 @@
+{
+  "title": "Australia & Pacific",
+  "sections": [
+    {
+      "type": "backlink",
+      "text": "← Back to All Itineraries",
+      "link": "/travel-guides/around-the-world"
+    },
+    {
+      "type": "header",
+      "title": "Australia & New Zealand Itineraries",
+      "style": "banner",
+      "text": "Choose a destination below to browse curated road trips, coastal wonders, and island escapes complete with highlights, best seasons, and 4-star hotel & transport budgets."
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🦘",
+          "badge": "Reef & Cities",
+          "title": "Australia",
+          "link": "/travel-guides/around-the-world/australia-pacific/australia",
+          "linkText": "View Australia →",
+          "text": "Explore Sydney, Melbourne, the Great Ocean Road, the Great Barrier Reef, Gold Coast beaches, and the iconic Outback (Uluru)."
+        },
+        {
+          "icon": "🥝",
+          "badge": "Fjords & Adventure",
+          "title": "New Zealand",
+          "link": "/travel-guides/around-the-world/australia-pacific/new-zealand",
+          "linkText": "View New Zealand →",
+          "text": "Discover both the North and South Islands—Auckland, Rotorua, Queenstown, Milford Sound, glaciers, and scenic alpine drives."
+        },
+        {
+          "icon": "🌺",
+          "badge": "Tropical Escapes",
+          "title": "South Pacific Islands",
+          "link": "/travel-guides/around-the-world/australia-pacific/south-pacific-islands",
+          "linkText": "View South Pacific →",
+          "text": "Unwind in paradise across Fiji, Bora Bora, Tahiti, and the Cook Islands—ideal on their own or paired with an Australia/NZ trip."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Cruise Basics",
+  "sections": [
+    {
+      "type": "header",
+      "title": "Welcome to Cruising",
+      "style": "banner",
+      "text": "A cruise is a floating hotel, restaurant, and entertainment venue all in one. You unpack once, wake up in a new destination almost every morning, and enjoy meals, shows, and activities as you travel from port to port."
+    },
+    {
+      "type": "heading",
+      "text": "1. Why Travelers Love Cruising"
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🧳",
+          "badge": "Easy Planning",
+          "title": "Unpack Once",
+          "text": "Visit multiple cities, islands, or countries without constantly packing suitcases, checking out of hotels, or rushing through airports."
+        },
+        {
+          "icon": "📦",
+          "badge": "Great Value",
+          "title": "All in One Place",
+          "text": "Your fare bundles your room, daily meals in the main dining room and buffet, pools, fitness centre, and most live evening entertainment."
+        },
+        {
+          "icon": "🎯",
+          "badge": "Every Travel Style",
+          "title": "Options for Everyone",
+          "text": "Whether you're travelling with kids, as a couple, solo, or with extended family, there is a ship size and atmosphere built to match your pace."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Understanding Cruise Cabin Types"
+    },
+    {
+      "type": "cards",
+      "columns": 4,
+      "items": [
+        {
+          "icon": "🛏️",
+          "badge": "Best Value",
+          "title": "Interior",
+          "text": "Windowless room inside the ship. Most budget-friendly option—great if you plan to spend most of your time exploring the ship and ports."
+        },
+        {
+          "icon": "🪟",
+          "badge": "Natural Light",
+          "title": "Ocean View",
+          "text": "Includes a sealed window or porthole for daylight and sea views without paying extra for a private balcony."
+        },
+        {
+          "icon": "🌅",
+          "badge": "Most Popular",
+          "title": "Balcony",
+          "text": "Features a private outdoor space with seating for fresh air and views—ideal for scenic routes like Alaska, fjords, or the Mediterranean."
+        },
+        {
+          "icon": "👑",
+          "badge": "Extra Space",
+          "title": "Suite",
+          "text": "Larger living and sleeping areas, plus upgraded perks that often include priority boarding, lounges, or concierge service."
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "title": "Explore More Cruise Guides",
+      "text": "Choose a guide below to learn which cruise fits your destination or read essential booking tips before you sail.\n\n[[Page 2: Cruise Tips & FAQ →|/cruises/cruise-tips-faq]] [[Page 3: Types of Cruises & Best Regions →|/cruises/cruise-type-regions]]"
+    },
+    {
+      "type": "cta",
+      "text": "Have questions about planning a cruise? Call [647-981-9070](tel:6479819070)"
+    }
+  ]
+}

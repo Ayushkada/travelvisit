@@ -1,0 +1,54 @@
+{
+  "title": "North America",
+  "sections": [
+    {
+      "type": "backlink",
+      "text": "← Back to All Itineraries",
+      "link": "/travel-guides/around-the-world"
+    },
+    {
+      "type": "header",
+      "title": "Caribbean & North America Itineraries",
+      "style": "banner",
+      "text": "Choose a region below to browse curated city breaks, scenic road trips, national parks, and tropical beach escapes complete with highlights, best seasons, and 4-star hotel & transport budgets."
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🍁",
+          "badge": "Mountains & Cities",
+          "title": "Canada",
+          "link": "/travel-guides/around-the-world/north-america/canada",
+          "linkText": "View Canada →",
+          "text": "Explore the Canadian Rockies (Banff, Jasper), Niagara Falls, Toronto, Vancouver, Whistler, and historic Quebec City & Montreal."
+        },
+        {
+          "icon": "🗽",
+          "badge": "Icons & Road Trips",
+          "title": "United States",
+          "link": "/travel-guides/around-the-world/north-america/united-states",
+          "linkText": "View United States →",
+          "text": "Discover New York City, Florida theme parks, California's coast, Las Vegas & the Grand Canyon, and tropical retreats in Hawaii."
+        },
+        {
+          "icon": "🌮",
+          "badge": "Culture & Resorts",
+          "title": "Mexico & Central America",
+          "link": "/travel-guides/around-the-world/north-america/mexico-central-america",
+          "linkText": "View Mexico & Central America →",
+          "text": "Experience Riviera Maya & Cancun resorts, Mexico City heritage, Chichen Itza, and lush rainforest adventures in Costa Rica."
+        },
+        {
+          "icon": "🌴",
+          "badge": "All-Inclusive & Beaches",
+          "title": "Caribbean Islands",
+          "link": "/travel-guides/around-the-world/north-america/caribbean-islands",
+          "linkText": "View Caribbean Islands →",
+          "text": "Relax on turquoise shores across Jamaica, Bahamas, Barbados, Dominican Republic (Punta Cana), St. Lucia, and Aruba."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Trains & Car Rentals",
+  "sections": [
+    {
+      "type": "header",
+      "pill": "TravelVisit.ca",
+      "title": "Railways, Rides & Car Rentals",
+      "text": "Book train tickets, airport transfers, rideshares, and rental cars worldwide—all opening in a new tab."
+    },
+    {
+      "type": "note",
+      "text": "**Quick Tip:** Booking trains and rental cars a few weeks early usually locks in the best rates. Keep your passport or driver’s license (and an International Driving Permit if travelling abroad) handy at pickup."
+    },
+    {
+      "type": "columns",
+      "items": [
+        {
+          "title": "Railways",
+          "links": [
+            {
+              "text": "VIA Rail Canada →",
+              "link": "https://www.viarail.ca",
+              "description": "Book coast-to-coast train tickets, schedules, and passes across Canada."
+            },
+            {
+              "text": "RailYatri (India Trains) →",
+              "link": "https://www.railyatri.in",
+              "description": "Book & cancel tickets, check schedules, seat availability & live status."
+            },
+            {
+              "text": "Rail Europe / Interrail →",
+              "link": "https://www.raileurope.com",
+              "description": "Rail passes and point-to-point train tickets across Europe & Switzerland."
+            }
+          ]
+        },
+        {
+          "title": "Rideshare & Transfers",
+          "links": [
+            {
+              "text": "Uber Global Rides →",
+              "link": "https://www.uber.com",
+              "description": "On-demand city rides and airport transfers worldwide."
+            },
+            {
+              "text": "Grab (Malaysia, Singapore, SE Asia) →",
+              "link": "https://www.grab.com",
+              "description": "The #1 ride-hailing app for Southeast Asia."
+            }
+          ]
+        },
+        {
+          "title": "Car Rentals",
+          "links": [
+            {
+              "text": "Rentalcars.com →",
+              "link": "https://www.rentalcars.com",
+              "description": "Compare major car rental brands worldwide in one place."
+            },
+            {
+              "text": "DiscoverCars →",
+              "link": "https://www.discovercars.com",
+              "description": "Compare local & international car rental deals and insurance options."
+            },
+            {
+              "text": "Enterprise Rent-A-Car →",
+              "link": "https://www.enterprise.ca",
+              "description": "Trusted car rentals across Canada, USA, Europe & South Africa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need help choosing a destination or custom tour? Call us at [647-981-9070](tel:6479819070)"
+    }
+  ]
+}

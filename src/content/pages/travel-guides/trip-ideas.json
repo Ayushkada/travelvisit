@@ -1,0 +1,63 @@
+{
+  "title": "Trip Ideas",
+  "sections": [
+    {
+      "type": "header",
+      "pill": "TravelVisit.ca",
+      "title": "Trip Ideas",
+      "text": "Looking for a specific kind of getaway? Browse trips by mood and travel style to find the perfect itinerary."
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🛕",
+          "title": "Pilgrimage",
+          "link": "/travel-guides/trip-ideas/pilgrimage",
+          "linkText": "Explore Pilgrimage →",
+          "text": "Spiritual journeys, sacred temples, and guided heritage routes across India, the Middle East, and Europe."
+        },
+        {
+          "icon": "🧗",
+          "title": "Adventure",
+          "link": "/travel-guides/trip-ideas/adventure",
+          "linkText": "Explore Adventure →",
+          "text": "Scenic hikes, mountain escapes, road trips, and thrilling outdoor experiences for active travelers."
+        },
+        {
+          "icon": "🏛️",
+          "title": "Culture & Heritage",
+          "link": "/travel-guides/trip-ideas/culture-heritage",
+          "linkText": "Explore Culture →",
+          "text": "Historic cities, ancient wonders, museums, local traditions, and iconic architecture around the world."
+        },
+        {
+          "icon": "🏖️",
+          "title": "Beach Relaxation",
+          "link": "/travel-guides/trip-ideas/beach-relaxation",
+          "linkText": "Explore Beaches →",
+          "text": "All-inclusive resorts, tropical islands, turquoise waters, and laid-back coastal getaways."
+        },
+        {
+          "icon": "🦜",
+          "title": "Nature & Wildlife",
+          "link": "/travel-guides/trip-ideas/nature-wildlife",
+          "linkText": "Explore Nature →",
+          "text": "National parks, safaris, scenic fjords, rainforests, and unforgettable wildlife encounters."
+        },
+        {
+          "icon": "👨‍👩‍👧",
+          "title": "Family-Friendly",
+          "link": "/travel-guides/trip-ideas/family-friendly",
+          "linkText": "Explore Family Trips →",
+          "text": "Theme parks, easy-paced itineraries, kid-approved resorts, and multi-generational trip ideas."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need help choosing a destination or custom tour? Call us at [647-981-9070](tel:6479819070)"
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "siteName": "TRAVELVISIT.CA",
+  "logoImage": "",
+  "tagline": "Everything you need. All in one place.",
+  "menu": [
+    {
+      "label": "🏠 Home",
+      "path": "/"
+    },
+    {
+      "label": "Travel Guides",
+      "path": "/travel-guides",
+      "children": [
+        {
+          "label": "Around the World",
+          "path": "/travel-guides/around-the-world",
+          "children": [
+            {
+              "label": "Asia",
+              "path": "/travel-guides/around-the-world/asia",
+              "children": [
+                {
+                  "label": "India & Nepal",
+                  "path": "/travel-guides/around-the-world/asia/india-nepal"
+                },
+                {
+                  "label": "Southeast Asia",
+                  "path": "/travel-guides/around-the-world/asia/southeast-asia"
+                },
+                {
+                  "label": "East Asia",
+                  "path": "/travel-guides/around-the-world/asia/east-asia"
+                },
+                {
+                  "label": "Islands & Beaches",
+                  "path": "/travel-guides/around-the-world/asia/islands-beaches"
+                }
+              ]
+            },
+            {
+              "label": "Europe",
+              "path": "/travel-guides/around-the-world/europe"
+            },
+            {
+              "label": "North America",
+              "path": "/travel-guides/around-the-world/north-america",
+              "children": [
+                {
+                  "label": "Canada",
+                  "path": "/travel-guides/around-the-world/north-america/canada",
+                  "children": [
+                    {
+                      "label": "Toronto",
+                      "path": "/travel-guides/around-the-world/north-america/canada/toronto"
+                    },
+                    {
+                      "label": "Vancouver",
+                      "path": "/travel-guides/around-the-world/north-america/canada/vancouver"
+                    },
+                    {
+                      "label": "Canadian Rockies/Banff",
+                      "path": "/travel-guides/around-the-world/north-america/canada/canadian-rockiesbanff"
+                    },
+                    {
+                      "label": "Quebec",
+                      "path": "/travel-guides/around-the-world/north-america/canada/quebec"
+                    }
+                  ]
+                },
+                {
+                  "label": "United States",
+                  "path": "/travel-guides/around-the-world/north-america/united-states",
+                  "children": [
+                    {
+                      "label": "New York",
+                      "path": "/travel-guides/around-the-world/north-america/united-states/new-york"
+                    },
+                    {
+                      "label": "Florida",
+                      "path": "/travel-guides/around-the-world/north-america/united-states/florida"
+                    },
+                    {
+                      "label": "California",
+                      "path": "/travel-guides/around-the-world/north-america/united-states/california"
+                    },
+                    {
+                      "label": "Las Vegas",
+                      "path": "/travel-guides/around-the-world/north-america/united-states/las-vegas"
+                    },
+                    {
+                      "label": "Hawaii",
+                      "path": "/travel-guides/around-the-world/north-america/united-states/hawaii"
+                    }
+                  ]
+                },
+                {
+                  "label": "Mexico & Central America",
+                  "path": "/travel-guides/around-the-world/north-america/mexico-central-america",
+                  "children": [
+                    {
+                      "label": "Cancun",
+                      "path": "/travel-guides/around-the-world/north-america/mexico-central-america/cancun"
+                    },
+                    {
+                      "label": "Costa Rica",
+                      "path": "/travel-guides/around-the-world/north-america/mexico-central-america/costa-rica"
+                    }
+                  ]
+                },
+                {
+                  "label": "Caribbean Islands",
+                  "path": "/travel-guides/around-the-world/north-america/caribbean-islands",
+                  "children": [
+                    {
+                      "label": "Jamaica",
+                      "path": "/travel-guides/around-the-world/north-america/caribbean-islands/jamaica"
+                    },
+                    {
+                      "label": "Bahamas",
+                      "path": "/travel-guides/around-the-world/north-america/caribbean-islands/bahamas"
+                    },
+                    {
+                      "label": "Barbados",
+                      "path": "/travel-guides/around-the-world/north-america/caribbean-islands/barbados"
+                    },
+                    {
+                      "label": "Dominican Republic",
+                      "path": "/travel-guides/around-the-world/north-america/caribbean-islands/dominican-republic"
+                    },
+                    {
+                      "label": "St Lucia",
+                      "path": "/travel-guides/around-the-world/north-america/caribbean-islands/st-lucia"
+                    }
+                  ]
+                },
+                {
+                  "label": "Europe",
+                  "path": "/travel-guides/around-the-world/north-america/europe",
+                  "children": [
+                    {
+                      "label": "Western Europe",
+                      "path": "/travel-guides/around-the-world/north-america/europe/western-europe"
+                    },
+                    {
+                      "label": "Southern & Mediterranean",
+                      "path": "/travel-guides/around-the-world/north-america/europe/southern-mediterranean"
+                    },
+                    {
+                      "label": "Central & Eastern Europe",
+                      "path": "/travel-guides/around-the-world/north-america/europe/central-eastern-europe"
+                    },
+                    {
+                      "label": "Northern Europe",
+                      "path": "/travel-guides/around-the-world/north-america/europe/northern-europe"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Africa",
+              "path": "/travel-guides/around-the-world/africa",
+              "children": [
+                {
+                  "label": "East Africa Safaris",
+                  "path": "/travel-guides/around-the-world/africa/east-africa-safaris"
+                },
+                {
+                  "label": "Southern Africa",
+                  "path": "/travel-guides/around-the-world/africa/southern-africa"
+                },
+                {
+                  "label": "North Africa",
+                  "path": "/travel-guides/around-the-world/africa/north-africa"
+                },
+                {
+                  "label": "Islands & Beaches",
+                  "path": "/travel-guides/around-the-world/africa/islands-beaches"
+                }
+              ]
+            },
+            {
+              "label": "South America",
+              "path": "/travel-guides/around-the-world/south-america"
+            },
+            {
+              "label": "Australia & Pacific",
+              "path": "/travel-guides/around-the-world/australia-pacific",
+              "children": [
+                {
+                  "label": "Australia",
+                  "path": "/travel-guides/around-the-world/australia-pacific/australia"
+                },
+                {
+                  "label": "New Zealand",
+                  "path": "/travel-guides/around-the-world/australia-pacific/new-zealand"
+                },
+                {
+                  "label": "South Pacific Islands",
+                  "path": "/travel-guides/around-the-world/australia-pacific/south-pacific-islands"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Trip Ideas",
+          "path": "/travel-guides/trip-ideas",
+          "children": [
+            {
+              "label": "Pilgrimage",
+              "path": "/travel-guides/trip-ideas/pilgrimage"
+            },
+            {
+              "label": "Adventure",
+              "path": "/travel-guides/trip-ideas/adventure"
+            },
+            {
+              "label": "Culture & Heritage",
+              "path": "/travel-guides/trip-ideas/culture-heritage"
+            },
+            {
+              "label": "Beach Relaxation",
+              "path": "/travel-guides/trip-ideas/beach-relaxation"
+            },
+            {
+              "label": "Nature & Wildlife",
+              "path": "/travel-guides/trip-ideas/nature-wildlife"
+            },
+            {
+              "label": "Family-Friendly",
+              "path": "/travel-guides/trip-ideas/family-friendly"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "✈️ Airline",
+      "path": "/airline",
+      "children": [
+        {
+          "label": "Airline reviews",
+          "path": "/airline/airline-reviews"
+        }
+      ]
+    },
+    {
+      "label": "Cruises",
+      "path": "/cruises",
+      "children": [
+        {
+          "label": "Cruise Basics",
+          "path": "/cruises/cruise-basics"
+        },
+        {
+          "label": "Cruise Tips & Faq",
+          "path": "/cruises/cruise-tips-faq"
+        },
+        {
+          "label": "Cruise Type & Regions",
+          "path": "/cruises/cruise-type-regions"
+        }
+      ]
+    },
+    {
+      "label": "🛡️ Insurance",
+      "path": "/insurance"
+    },
+    {
+      "label": "❓ FAQ",
+      "path": "/faq"
+    },
+    {
+      "label": "Trains & Car Rentals",
+      "path": "/train-travel-car-rentals-"
+    }
+  ],
+  "footer": {
+    "text": "© 2026 TravelVisit.ca. All Rights Reserved.",
+    "columns": [
+      {
+        "title": "Plan your trip",
+        "links": [
+          {
+            "label": "Travel Guides",
+            "path": "/travel-guides"
+          },
+          {
+            "label": "Around the World",
+            "path": "/travel-guides/around-the-world"
+          },
+          {
+            "label": "Trip Ideas",
+            "path": "/travel-guides/trip-ideas"
+          }
+        ]
+      },
+      {
+        "title": "Travel tools",
+        "links": [
+          {
+            "label": "Airline check-in",
+            "path": "/airline"
+          },
+          {
+            "label": "Cruises",
+            "path": "/cruises"
+          },
+          {
+            "label": "Trains & car rentals",
+            "path": "/train-travel-car-rentals-"
+          },
+          {
+            "label": "Insurance",
+            "path": "/insurance"
+          }
+        ]
+      },
+      {
+        "title": "Help",
+        "links": [
+          {
+            "label": "Passport & visa FAQ",
+            "path": "/faq"
+          },
+          {
+            "label": "Cruise tips & FAQ",
+            "path": "/cruises/cruise-tips-faq"
+          },
+          {
+            "label": "Call 647-981-9070",
+            "path": "tel:6479819070"
+          }
+        ]
+      }
+    ]
+  },
+  "phone": "647-981-9070"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Around the World",
+  "sections": [
+    {
+      "type": "header",
+      "pill": "TravelVisit.ca",
+      "title": "Around the World",
+      "text": "Explore destinations by continent with seasonal timing and ready-to-use country itineraries."
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🌏",
+          "badge": "Best time: Oct – Mar",
+          "title": "Asia",
+          "link": "/travel-guides/around-the-world/asia",
+          "linkText": "Explore Asia →",
+          "text": "India, Japan, Thailand, Singapore, Malaysia, Vietnam, and Dubai/Middle East."
+        },
+        {
+          "icon": "🚆",
+          "badge": "Best time: May – Sep",
+          "title": "Europe",
+          "link": "/travel-guides/around-the-world/europe",
+          "linkText": "Explore Europe →",
+          "text": "Italy, Switzerland, France, Spain, Greece, UK, and Central Europe rail routes."
+        },
+        {
+          "icon": "🗽",
+          "badge": "Best time: Year-round",
+          "title": "North America",
+          "link": "/travel-guides/around-the-world/north-america",
+          "linkText": "Explore North America →",
+          "text": "Canada, United States, Mexico, Alaska cruises, and Caribbean islands."
+        },
+        {
+          "icon": "🌍",
+          "badge": "Best time: May – Oct",
+          "title": "Africa",
+          "link": "/travel-guides/around-the-world/africa",
+          "linkText": "Explore Africa →",
+          "text": "Egypt & Nile cruises, South Africa, Kenya, Tanzania, and Morocco."
+        },
+        {
+          "icon": "🌎",
+          "badge": "Best time: Nov – Mar",
+          "title": "South America",
+          "link": "/travel-guides/around-the-world/south-america",
+          "linkText": "Explore South America →",
+          "text": "Peru (Machu Picchu), Brazil, Argentina, Chile, and Patagonia."
+        },
+        {
+          "icon": "🏝️",
+          "badge": "Best time: Sep – Nov / Mar – May",
+          "title": "Australia & Pacific",
+          "link": "/travel-guides/around-the-world/australia-pacific",
+          "linkText": "Explore Pacific →",
+          "text": "Sydney, Melbourne, New Zealand fjords, Fiji, and Tahiti."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need help choosing a destination or custom tour? Call us at [647-981-9070](tel:6479819070)"
+    }
+  ]
+}

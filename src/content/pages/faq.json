@@ -1,0 +1,104 @@
+{
+  "title": "FAQ",
+  "sections": [
+    {
+      "type": "header",
+      "pill": "TravelVisit.ca",
+      "title": "Passport, Visa, Customs & Travel FAQ",
+      "text": "Straight, practical answers to passport validity, check-in, extra baggage, OCI cards, Air Suvidha, e-Arrival, UK & USA transit visas, Canadian PR travel, and cash/customs rules before you fly."
+    },
+    {
+      "type": "heading",
+      "text": "1. Passport, Check-In & Baggage"
+    },
+    {
+      "type": "qa",
+      "items": [
+        {
+          "question": "How long must my passport be valid before international travel?",
+          "answer": "Most international destinations require your passport to be valid for at least **6 months beyond your return date**, with at least 2 blank visa pages. Make sure the name on your flight ticket matches your passport exactly.\n\n**Canadian Permanent Residents:** Always carry both your valid original passport and your valid Permanent Resident (PR) Card when returning to Canada.\n\n[[Canada Travel Advisories →|https://travel.gc.ca/]] [[Go to Our Airline Page (Check-In) →|/airline]]"
+        },
+        {
+          "question": "When does online web check-in open and when should I arrive at the airport?",
+          "answer": "- Online web check-in usually opens **24–48 hours** before departure—have your 6-character booking reference (PNR) and last name ready.\n- Arrive at the airport at least **3 hours early** for international flights.\n\n[[Web Check-In Links (Our Airline Page) →|/airline]]"
+        },
+        {
+          "question": "How much baggage can I take and how do I buy extra baggage?",
+          "answer": "Baggage allowances and extra-bag fees depend on your airline, route, and fare class. **Pre-purchasing extra baggage online** through your airline before arriving at the airport is usually cheaper than paying at the counter.\n\nKeep passports, visas, OCI cards, medications, chargers, and one change of clothes in your carry-on bag. If you are on two separate tickets, allow extra connection time to clear immigration, collect bags, and re-check in.\n\n[[Baggage Rules & Extra Baggage (Our Airline Page) →|/airline]]"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. India Travel: Air Suvidha, e-Arrival, Visa & OCI"
+    },
+    {
+      "type": "qa",
+      "items": [
+        {
+          "question": "Is Air Suvidha required for flying to India?",
+          "answer": "**Yes.** Under the 2026 **Air Suvidha 2.0** requirement, all international passengers arriving in India by air (including Indian citizens, NRIs, OCI cardholders, and foreign visitors) must submit the free Self-Declaration Form online before arrival immigration—ideally within 24 hours before arrival.\n\n[[Official Air Suvidha 2.0 Portal →|https://airsuvidha.civilaviation.gov.in/]]"
+        },
+        {
+          "question": "Do I need to fill out the India e-Arrival Card before landing?",
+          "answer": "**Yes, for foreign nationals and OCI cardholders.** The free digital **e-Arrival Card** replaces the paper disembarkation card and should be completed online within 72 hours before arrival. (It is for arrival information, not a visa. Indian passport holders are exempt.)\n\n[[Official India e-Arrival Card Portal →|https://indianvisaonline.gov.in/earrival/]]"
+        },
+        {
+          "question": "What are the OCI Card rules when I get a new passport (and what is e-OCI)?",
+          "answer": "- **Always carry:** Your physical OCI card booklet along with your current foreign passport (existing physical OCI cards remain valid).\n- **Updating a new passport:** Update your new foreign passport details and latest photo online within 3 months of getting a new passport (irrespective of age). You do **not** need a new physical OCI booklet solely because of passport renewal or age.\n- **After turning 20:** Furnish updated biometric information to the concerned Indian Mission/Post or FRRO when updating particulars.\n- **Fees & e-OCI:** Downloading the **e-OCI Card** and updating passport details within 3 months are **free** on the official portal. The delayed-update penalty (US$25) is temporarily waived through **December 31, 2026**.\n\n[[Official OCI Services & e-OCI Portal →|https://ociservices.gov.in/]] [[Official India e-Visa Portal →|https://indianvisaonline.gov.in/]]"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. UK & USA Transit Visas and Canadian PR Travel"
+    },
+    {
+      "type": "qa",
+      "items": [
+        {
+          "question": "Do I need a UK Visa or Transit Visa if I have a layover in London?",
+          "answer": "Transit rules through UK airports (London Heathrow, Gatwick, Manchester) depend on your nationality, whether you hold a valid Canadian/US visa or PR card, and whether you pass through border control:\n\n- **Direct Airside Transit Visa (DATV):** May be required if you stay airside (do **not** pass through UK border control) and are not exempt.\n- **Visitor in Transit Visa:** Generally needed if you **must** pass through UK border control (for example, to collect checked baggage, change airports, or stay overnight) and leave within 48 hours.\n- **Common Exemptions:** Travelers holding a valid visa or permanent residence permit for Canada, the USA, Australia, or New Zealand (or a UK ETA / Standard Visitor visa) often qualify for exemptions—always verify before you fly.\n\n[[UK Transit Visa Overview (GOV.UK) →|https://www.gov.uk/transit-visa]] [[Check If You Need a UK Visa →|https://www.gov.uk/check-uk-visa]] [[Apply for UK Transit Visa →|https://www.gov.uk/transit-visa/apply]]"
+        },
+        {
+          "question": "Can I travel through the USA if I stay inside the airport only?",
+          "answer": "**No, not without a US visa.** The United States does **not** offer visa-free airside transit—even if you never leave the airport and only have a 2-hour layover, you must clear US immigration and customs at your first US airport.\n\n- **If you already have a valid B-1/B-2 Visitor Visa:** You can use it to transit. You do **not** need a separate transit visa.\n- **If you do not have a US visa:** You must apply for a **C-1 Transit Visa** (or a B-1/B-2 visa, same **US$185** fee) using Form DS-160, biometrics, and an interview.\n- **No US visa?** Book a route via Europe, the Middle East, or Asia that does not stop in the United States.\n\n[[Official U.S. Transit Visa (State.gov) →|https://travel.state.gov/content/travel/en/us-visas/other-visa-categories/transit.html]]"
+        },
+        {
+          "question": "I have an Indian passport only—do I need a transit visa for a layover?",
+          "answer": "It depends on the country you are transiting through and whether you hold a valid visa or PR card from Canada, the USA, the UK, Australia, or New Zealand:\n\n- **United States (USA):** **Yes, always.** Indian passport holders are not eligible for ESTA and must have a valid **C-1 Transit Visa** or **B-1/B-2 Visitor Visa** for any US airport connection—even without leaving the airport.\n- **United Kingdom (UK):** **Usually yes** (Direct Airside Transit Visa for staying airside, or Visitor in Transit Visa if passing border control)—**unless** you qualify for an exemption (for example, holding a valid visa or PR permit for Canada, the USA, Australia, or New Zealand, or a UK ETA / Visitor Visa).\n- **Always verify before booking:** Never buy a non-refundable connecting flight before checking the transit country’s official rules for your exact passport and tickets.\n\n[[U.S. Transit Visa Rules →|https://travel.state.gov/content/travel/en/us-visas/other-visa-categories/transit.html]] [[Check UK Transit Visa Rules →|https://www.gov.uk/check-uk-visa]]"
+        },
+        {
+          "question": "I have an Indian passport and a Canadian PR Card—which countries can I visit visa-free?",
+          "answer": "A valid **Canadian PR Card** lets Indian passport holders visit **30+ countries** visa-free or with visa-on-arrival (always carry both your valid Indian passport and valid physical PR card):\n\n- **Mexico & Caribbean:** Mexico (up to 180 days), Bahamas, Bermuda, Aruba, Curaçao, Cayman Islands, Turks & Caicos, Dominican Republic, Jamaica, and Cuba (tourist card).\n- **Central & South America:** Costa Rica, Panama, Belize, Guatemala, Honduras, El Salvador, Nicaragua, and Peru (up to 180 days).\n- **Asia & Middle East:** Qatar (visa-on-arrival), Singapore (96-hour / eligible transit or simplified entry), South Korea, and Taiwan (online Travel Authorization Certificate).\n- **Important reminder:** Entry rules, minimum PR card validity (often 90–180 days), and return-ticket requirements vary by country—always confirm with the destination’s official embassy website before booking.\n\n[[Check Entry Rules (Travel.gc.ca) →|https://travel.gc.ca/]]"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "4. Cash Limits & Customs Rules (Canada & India)"
+    },
+    {
+      "type": "qa",
+      "items": [
+        {
+          "question": "How much cash can I carry in or out of Canada?",
+          "answer": "There is **no legal limit** on how much cash you can bring into or take out of Canada. However, if you carry **CAD $10,000 or more** (or the equivalent in foreign currency, or a combination of cash and monetary instruments such as cheques, bank drafts, money orders, or bearer stocks/bonds), you **must declare it** to the CBSA.\n\n- **Penalty for not declaring:** CBSA can seize all funds and charge penalties from **5% to 50%** of the seized amount.\n- **NEXUS members:** You cannot use NEXUS lanes if carrying CAD $10,000 or more.\n\n[[CBSA Cash Declaration Rules →|https://www.cbsa-asfc.gc.ca/travel-voyage/ttd-vdd-eng.html]]"
+        },
+        {
+          "question": "How much cash and Indian Rupees (INR) can I carry in or out of India?",
+          "answer": "- **Indian Rupees (INR):** Importing or exporting Indian Rupees is prohibited for foreign nationals. **Indian residents** traveling abroad or returning can carry up to **₹25,000**.\n- **Foreign Currency:** You can bring any amount of foreign currency into India, but you must submit a **Currency Declaration Form** if carrying over **USD $5,000** in currency notes (or equivalent), or over **USD $10,000** combined in cash, bank notes, and traveller’s cheques.\n- **Leaving India:** Tourists and NRIs cannot take out more foreign currency than they brought in (unspent balance).\n\n[[India Customs Departure Guidelines →|https://mumbaicustomszone3.gov.in/departure-passenger-guidelines]]"
+        },
+        {
+          "question": "What else do I need to watch out for at Customs (gifts, food, gold, medications)?",
+          "answer": "- **Always declare:** Food, plants, seeds, meat/dairy products, alcohol, tobacco, large gifts, and high-value jewellery/gold above your duty-free allowance. When in doubt, **declare it**—declaring honestly avoids fines and delays.\n- **Medications:** Keep prescription medicines in their original pharmacy bottles with your name clearly printed, and carry a copy of your prescription in your carry-on bag.\n- **Canada Advance Declaration:** You can complete your CBSA declaration ahead of time using the official ArriveCAN / Advance Declaration tool when returning to major Canadian airports.\n\n[[Government of Canada Travel & Customs →|https://travel.gc.ca/]] [[VIA Rail Canada →|https://www.viarail.ca/en]]"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Still have a question?",
+      "text": "Need help checking visa rules, transit requirements, or departure checklists? Call us at [647-981-9070](tel:6479819070)"
+    }
+  ]
+}

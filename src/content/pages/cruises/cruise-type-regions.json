@@ -1,0 +1,45 @@
+{
+  "title": "Cruise Type & Regions",
+  "sections": [
+    {
+      "type": "header",
+      "title": "Cruises Guide",
+      "style": "banner",
+      "text": "Everything you need to know before you set sail. Explore how cruising works, essential booking tips, and which cruise line fits your dream destination best."
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🧭",
+          "badge": "Start Here",
+          "title": "Cruise Basics",
+          "link": "/cruises/cruise-basics",
+          "linkText": "Read Cruise Basics →",
+          "text": "New to cruising? Learn why travelers love unpacking once, what is part of a typical cruise day, and how Interior, Ocean View, Balcony, and Suite cabins compare."
+        },
+        {
+          "icon": "💡",
+          "badge": "Before You Sail",
+          "title": "Cruise Tips & FAQ",
+          "link": "/cruises/cruise-tips-faq",
+          "linkText": "Read Tips & FAQ →",
+          "text": "Find out the best time to book, what is included versus extra, passport and PR Card rules for ports, and why flying in a day early matters."
+        },
+        {
+          "icon": "🗺️",
+          "badge": "Compare & Choose",
+          "title": "Cruise Types & Regions",
+          "link": "/cruises/cruise-type-regions",
+          "linkText": "Explore Types & Regions →",
+          "text": "Compare Mainstream, Premium, River, Luxury, Expedition, and Adults-Only ships—plus a region-by-region table matching the best cruise lines to each destination."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need help choosing the right cruise line, cabin, or sailing date?\n\n[Call 647-981-9070](tel:6479819070)"
+    }
+  ]
+}

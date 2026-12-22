@@ -1,0 +1,86 @@
+{
+  "title": "Travel Guides",
+  "sections": [
+    {
+      "type": "header",
+      "pill": "TravelVisit.ca",
+      "title": "Travel Guides",
+      "text": "Practical itineraries, clear budget ideas, and day-by-day planning—all in one place to help you plan smarter."
+    },
+    {
+      "type": "cards",
+      "columns": 2,
+      "items": [
+        {
+          "icon": "🌍",
+          "badge": "Explore by Region",
+          "title": "Around the World",
+          "text": "Browse destinations by continent—Asia, Europe, Middle East, Africa, North America, and South America—with seasonal timing and ready-to-use country itineraries.\n\n[[Explore Regions →|/travel-guides/around-the-world]]"
+        },
+        {
+          "icon": "✨",
+          "badge": "Explore by Style",
+          "title": "Trip Ideas",
+          "text": "Looking for a specific kind of getaway? Browse trips by mood: Pilgrimage, Adventure, Culture & Heritage, Beach & Relaxation, Nature & Wildlife, and Family-Friendly.\n\n[[Browse Trip Ideas →|/travel-guides/trip-ideas]]"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "heading": "Railways, Rides & Car Rentals",
+      "items": [
+        {
+          "title": "Railways",
+          "links": [
+            {
+              "text": "VIA Rail Canada →",
+              "link": "https://www.viarail.ca"
+            },
+            {
+              "text": "RailYatri (India Trains) →",
+              "link": "https://www.railyatri.in"
+            },
+            {
+              "text": "Rail Europe / Interrail →",
+              "link": "https://www.raileurope.com"
+            }
+          ]
+        },
+        {
+          "title": "Rideshare & Transfers",
+          "links": [
+            {
+              "text": "Uber Global Rides →",
+              "link": "https://www.uber.com"
+            },
+            {
+              "text": "Grab (Malaysia, Singapore, SE Asia) →",
+              "link": "https://www.grab.com"
+            }
+          ]
+        },
+        {
+          "title": "Car Rentals",
+          "links": [
+            {
+              "text": "Rentalcars.com →",
+              "link": "https://www.rentalcars.com"
+            },
+            {
+              "text": "DiscoverCars →",
+              "link": "https://www.discovercars.com"
+            },
+            {
+              "text": "Enterprise Rent-A-Car →",
+              "link": "https://www.enterprise.ca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need help choosing a destination or custom tour? Call us at [647-981-9070](tel:6479819070)"
+    }
+  ]
+}

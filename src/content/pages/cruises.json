@@ -1,0 +1,131 @@
+{
+  "title": "Cruises",
+  "sections": [
+    {
+      "type": "header",
+      "pill": "TravelVisit.ca",
+      "title": "Cruise Guide: Types & Best Regions",
+      "text": "Not all cruises are the same. Whether you want a mega-ship packed with family entertainment, a calm cultural river cruise, or a wildlife expedition, here is how to pick the right cruise style for your destination.",
+      "buttons": [
+        {
+          "text": "↓ Jump to Best Cruise by Region",
+          "link": "/#best-regions"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "1. Different Types of Cruises"
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🎡",
+          "badge": "Families & First-Timers",
+          "title": "Mainstream Ocean Cruises",
+          "note": "**Examples:** Royal Caribbean, Norwegian (NCL), MSC Cruises, Disney, Carnival.",
+          "text": "Large resort-style ships with pools, waterslides, Broadway shows, kids' clubs, and plenty of dining choices."
+        },
+        {
+          "icon": "🥂",
+          "badge": "Couples & Foodies",
+          "title": "Premium Ocean Cruises",
+          "note": "**Examples:** Celebrity Cruises, Princess Cruises, Holland America Line.",
+          "text": "Mid-to-large modern ships with a calmer atmosphere, elevated dining, fewer crowds, and adult-focused spaces."
+        },
+        {
+          "icon": "🚣",
+          "badge": "Culture & Smooth Sailing",
+          "title": "River Cruises",
+          "note": "**Examples:** Viking River, AmaWaterways, Avalon Waterways, Uniworld.",
+          "text": "Smaller, intimate ships that glide right into the heart of historic cities—no open-ocean waves and excursions are often included."
+        },
+        {
+          "icon": "🛥️",
+          "badge": "All-Inclusive Comfort",
+          "title": "Luxury & Yacht Cruises",
+          "note": "**Examples:** Regent Seven Seas, Silversea, Seabourn, Ritz-Carlton Yacht Collection.",
+          "text": "Small all-suite ships with high crew-to-guest ratios, gourmet dining, Wi-Fi, and drinks often included in the fare."
+        },
+        {
+          "icon": "🧊",
+          "badge": "Nature & Adventure",
+          "title": "Expedition Cruises",
+          "note": "**Examples:** Lindblad/National Geographic, Quark, Ponant, Hurtigruten (HX).",
+          "text": "Purpose-built smaller ships designed for remote wildlife regions, glaciers, and Zodiac boat landings with naturalists."
+        },
+        {
+          "icon": "🍸",
+          "badge": "18+ Only",
+          "title": "Adults-Only Cruises",
+          "note": "**Examples:** Virgin Voyages (lively), Viking Ocean (calm & cultural).",
+          "text": "Kid-free voyages tailored for couples, solo travelers, and friends—ranging from lively nightlife to calm cultural trips."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Which Cruise Is Best for Each Region?",
+      "anchor": "best-regions"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Region / Sector",
+        "Best Cruise Type",
+        "Top Cruise Lines",
+        "Why It Fits Best"
+      ],
+      "rows": [
+        [
+          "**Caribbean & Bahamas**",
+          "Mainstream or Adults-Only Ocean",
+          "Royal Caribbean, MSC, Disney, Virgin Voyages, Celebrity",
+          "Great for first-timers and families; includes private island stops like CocoCay or Ocean Cay."
+        ],
+        [
+          "**Alaska**",
+          "Premium Ocean or Expedition",
+          "Princess, Holland America, Celebrity, Royal Caribbean",
+          "Offers scenic glacier days (like Glacier Bay) and easy routes from Vancouver or Seattle."
+        ],
+        [
+          "**Mediterranean (Europe)**",
+          "Ocean (Port-Focused)",
+          "Princess, Celebrity, MSC, Azamara, Viking",
+          "Visit multiple coastal countries (Italy, Greece, Spain) without unpacking between hotels."
+        ],
+        [
+          "**Central Europe (Danube / Rhine)**",
+          "River Cruise",
+          "Viking, AmaWaterways, Avalon Waterways, Uniworld",
+          "Docks right inside historic city centres in Austria, Germany, Hungary, and France."
+        ],
+        [
+          "**Egypt (Nile River)**",
+          "River Cruise or Dahabiya",
+          "Viking, AmaWaterways, Uniworld, Nour El Nil (traditional)",
+          "The smoothest way to see Luxor, Aswan, and ancient Nile temples between Cairo stays."
+        ],
+        [
+          "**Southeast Asia (Mekong)**",
+          "River or Ocean Cruise",
+          "AmaWaterways, Avalon (Mekong); Celebrity, Royal Caribbean (Ocean)",
+          "River cruises link Vietnam & Cambodia; ocean ships link Singapore, Thailand, and Vietnam."
+        ],
+        [
+          "**Australia & New Zealand**",
+          "Premium Ocean",
+          "Princess, Celebrity, Holland America, Royal Caribbean",
+          "Combines Sydney, New Zealand's fjords (Milford Sound), and South Pacific islands in one trip."
+        ]
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need help choosing the right cabin, cruise line, or sailing season?\n\n[Call 647-981-9070](tel:6479819070)"
+    }
+  ]
+}

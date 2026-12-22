@@ -1,0 +1,96 @@
+{
+  "title": "Insurance",
+  "sections": [
+    {
+      "type": "header",
+      "pill": "TRAVELVISIT.CA",
+      "title": "Travel Insurance Guide & Quotes",
+      "text": "Protect your trip with emergency medical, cancellation, and baggage coverage before you fly."
+    },
+    {
+      "type": "note",
+      "text": "**Why Travel Insurance Matters:** Provincial health plans do not cover most medical expenses outside Canada—even for a short trip to the United States. Always arrange travel medical and trip protection before you leave home."
+    },
+    {
+      "type": "heading",
+      "text": "Types of Coverage"
+    },
+    {
+      "type": "cards",
+      "style": "info",
+      "items": [
+        {
+          "icon": "🏥",
+          "title": "Emergency Medical",
+          "text": "Covers unexpected hospital stays, doctors, ambulance services, and emergency return home while travelling outside your province or country."
+        },
+        {
+          "icon": "🧾",
+          "title": "Trip Cancellation & Interruption",
+          "text": "Reimburses non-refundable trip costs if a covered event forces you to cancel before departure or return home early."
+        },
+        {
+          "icon": "🧳",
+          "title": "Baggage Loss & Delay",
+          "text": "Helps cover lost, stolen, or damaged luggage and essential items if your bags are delayed in transit."
+        },
+        {
+          "icon": "🛬",
+          "title": "Visitors to Canada",
+          "text": "Emergency medical coverage for visiting family, parents, and Super Visa travellers coming to Canada."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Trusted Insurance Providers & Official Guides"
+    },
+    {
+      "type": "cards",
+      "style": "tool",
+      "items": [
+        {
+          "icon": "🛡️",
+          "title": "Manulife CoverMe® →",
+          "link": "https://www.manulife.com/ca/en/personal/insurance/travel-insurance/travelling-canadians",
+          "text": "**Manulife CoverMe® →** Single-trip, multi-trip, all-inclusive, and top-up travel insurance for Canadians."
+        },
+        {
+          "icon": "🛡️",
+          "title": "RBC Insurance →",
+          "link": "https://www.rbcinsurance.com/en-ca/travel-insurance/",
+          "text": "**RBC Insurance →** Travel package, medical, cancellation, and Visitor to Canada plans with 24/7 support."
+        },
+        {
+          "icon": "🛡️",
+          "title": "TD Insurance →",
+          "link": "https://www.tdinsurance.com/products-services/travel-medical-insurance",
+          "text": "**TD Insurance →** Compare single-trip, multi-trip, and cancellation plans with online quotes and claims."
+        },
+        {
+          "icon": "🍁",
+          "title": "Gov. of Canada Guide →",
+          "link": "https://travel.gc.ca/travelling/documents/travel-insurance",
+          "text": "**Gov. of Canada Guide →** Official federal checklist on what your travel health insurance policy should cover."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quick Checklist Before You Buy"
+    },
+    {
+      "type": "note",
+      "style": "checklist",
+      "text": "- **Medical Evacuation:** Confirm the policy covers emergency evacuation to Canada or the nearest suitable medical facility.\n- **Pre-Existing Conditions:** Check the policy's stability period carefully and verify any existing medical conditions in writing before departure.\n- **Deductible & Coverage Limits:** Review whether there is a deductible and confirm continuous coverage for your exact travel dates.\n- **24/7 Emergency Number:** Save the insurer's worldwide emergency assistance phone number in your phone and keep a copy with your passport."
+    },
+    {
+      "type": "cta",
+      "text": "Have questions about adding travel insurance to your booking? Call us at [647-981-9070](tel:6479819070)"
+    },
+    {
+      "type": "fineprint",
+      "text": "*TravelVisit.ca provides informational links only. Coverage details, exclusions, and eligibility vary by insurer—always read the official policy wording before purchasing."
+    }
+  ]
+}

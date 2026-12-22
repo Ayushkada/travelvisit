@@ -1,0 +1,12 @@
+# dependencies and build output (recreated by npm install / npm run build)
+node_modules
+dist
+
+# local / editor / system files
+.env
+.env.*
+.vercel
+.DS_Store
+*.log
+.vscode
+.idea

@@ -1,0 +1,54 @@
+{
+  "title": "Africa",
+  "sections": [
+    {
+      "type": "backlink",
+      "text": "← Back to All Itineraries",
+      "link": "/travel-guides/around-the-world"
+    },
+    {
+      "type": "header",
+      "title": "Africa & Indian Ocean Itineraries",
+      "style": "banner",
+      "text": "Choose a region below to browse curated safari circuits, ancient wonders, and tropical island escapes complete with highlights, best seasons, and 4-star hotel & transport budgets."
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🦁",
+          "badge": "Big Five & Migration",
+          "title": "East Africa Safaris",
+          "link": "/travel-guides/around-the-world/africa/east-africa-safaris",
+          "linkText": "View East Africa Safaris →",
+          "text": "Classic Big Five safaris combining Kenya (Masai Mara, Amboseli), Tanzania (Serengeti, Ngorongoro Crater), and Zanzibar beach extensions."
+        },
+        {
+          "icon": "🦒",
+          "badge": "Wildlife & Coast",
+          "title": "Southern Africa",
+          "link": "/travel-guides/around-the-world/africa/southern-africa",
+          "linkText": "View Southern Africa →",
+          "text": "Explore Cape Town, Kruger safaris, the Garden Route, Victoria Falls, and Botswana wildlife escapes."
+        },
+        {
+          "icon": "🐪",
+          "badge": "History & Deserts",
+          "title": "North Africa",
+          "link": "/travel-guides/around-the-world/africa/north-africa",
+          "linkText": "View North Africa →",
+          "text": "Ancient wonders and vibrant culture across Egypt (Cairo, Nile Cruises, Luxor) and Morocco (Marrakech, Sahara Desert, Fes)."
+        },
+        {
+          "icon": "🏝️",
+          "badge": "Tropical Escapes",
+          "title": "Islands & Beaches",
+          "link": "/travel-guides/around-the-world/africa/islands-beaches",
+          "linkText": "View Islands & Beaches →",
+          "text": "Unwind in crystal-clear waters and lush tropical retreats including Mauritius, Seychelles, Madagascar, Sri Lanka, and Maldives."
+        }
+      ]
+    }
+  ]
+}

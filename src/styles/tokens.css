@@ -1,0 +1,35 @@
+/* Colors derived from the few in src/theme.js, so changing the brand color re-colors everything. */
+:root {
+  --tint: color-mix(in srgb, var(--primary) 7%, var(--surface));
+  --tint-strong: color-mix(in srgb, var(--primary) 15%, var(--surface));
+  --border-brand: color-mix(in srgb, var(--primary) 30%, var(--surface));
+  --primary-dark: color-mix(in srgb, var(--primary) 78%, #000);
+  --primary-text: color-mix(in srgb, var(--primary) 82%, #000); /* readable brand color for small text */
+  --gradient: linear-gradient(135deg, var(--primary), var(--secondary));
+  --hero-gradient: var(--gradient); /* big banners that carry white text */
+  --on-primary: #fff;
+
+  --header-bg: color-mix(in srgb, var(--surface) 78%, transparent);
+  --footer-bg: color-mix(in srgb, var(--primary) 18%, #0a1020);
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, .05), 0 4px 14px -6px rgba(15, 23, 42, .1);
+  --shadow-lg: 0 24px 60px -20px rgba(15, 23, 42, .3);
+  --glow: 0 18px 40px -14px color-mix(in srgb, var(--primary) 55%, transparent);
+
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+[data-theme="dark"] {
+  --primary-dark: color-mix(in srgb, var(--primary) 70%, #fff);
+  --primary-text: var(--primary);
+  --tint: color-mix(in srgb, var(--primary) 9%, var(--surface));
+  --tint-strong: color-mix(in srgb, var(--primary) 18%, var(--surface));
+  --border-brand: color-mix(in srgb, var(--primary) 35%, var(--surface));
+  --on-primary: #04121f;
+  --hero-gradient: linear-gradient(135deg, color-mix(in srgb, var(--primary) 48%, #06101f), color-mix(in srgb, var(--secondary) 52%, #06101f));
+  --header-bg: color-mix(in srgb, var(--surface) 72%, transparent);
+  --footer-bg: color-mix(in srgb, var(--primary) 8%, #04070f);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 14px -6px rgba(0, 0, 0, .5);
+  --shadow-lg: 0 24px 60px -20px rgba(0, 0, 0, .8);
+  --glow: 0 18px 40px -16px color-mix(in srgb, var(--primary) 60%, transparent);
+}

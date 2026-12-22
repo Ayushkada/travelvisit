@@ -1,0 +1,54 @@
+{
+  "title": "Europe",
+  "sections": [
+    {
+      "type": "backlink",
+      "text": "← Back to All Itineraries",
+      "link": "/travel-guides/around-the-world"
+    },
+    {
+      "type": "header",
+      "title": "Europe Itineraries",
+      "style": "banner",
+      "text": "Choose a region below to browse curated rail loops, historic cities, coastal escapes, and scenic alpine adventures complete with highlights, best seasons, and 4-star hotel & transport budgets."
+    },
+    {
+      "type": "cards",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "🥐",
+          "badge": "Icons & Alps",
+          "title": "Western Europe",
+          "link": "/travel-guides/around-the-world/north-america/europe/western-europe",
+          "linkText": "View Western Europe →",
+          "text": "Explore France (Paris), the United Kingdom (London, Scotland), Switzerland's scenic Alps, the Netherlands, and Belgium."
+        },
+        {
+          "icon": "🍋",
+          "badge": "Sun & Coast",
+          "title": "Southern & Mediterranean",
+          "link": "/travel-guides/around-the-world/north-america/europe/southern-mediterranean",
+          "linkText": "View Southern & Mediterranean →",
+          "text": "Discover Italy (Rome, Venice, Amalfi Coast), Spain, Portugal, Greece (Santorini, Athens), and Croatia's Adriatic coast."
+        },
+        {
+          "icon": "🏰",
+          "badge": "Castles & Culture",
+          "title": "Central & Eastern Europe",
+          "link": "/travel-guides/around-the-world/north-america/europe/central-eastern-europe",
+          "linkText": "View Central & Eastern Europe →",
+          "text": "Experience Germany, Austria (Vienna, Salzburg), Czechia (Prague), Hungary (Budapest), and Slovenia's Lake Bled."
+        },
+        {
+          "icon": "🌌",
+          "badge": "Fjords & Northern Lights",
+          "title": "Northern Europe",
+          "link": "/travel-guides/around-the-world/north-america/europe/northern-europe",
+          "linkText": "View Northern Europe →",
+          "text": "Journey through Norway's dramatic fjords, Iceland's glaciers and volcanoes, Finland (Lapland), Sweden, and Denmark."
+        }
+      ]
+    }
+  ]
+}

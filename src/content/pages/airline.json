@@ -1,0 +1,143 @@
+{
+  "title": "Airline",
+  "sections": [
+    {
+      "type": "header",
+      "pill": "TravelVisit.ca",
+      "title": "Airline Hub: Check-In, Baggage & Claims",
+      "text": "Official links for online web check-in, baggage allowances, and customer complaints—all opening in a new tab.",
+      "buttons": [
+        {
+          "text": "↓ Jump to Airline Reviews & Submit Feedback",
+          "link": "/#airline-reviews"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "**Quick Tip:** Online check-in usually opens **24–48 hours** before departure. Have your 6-character booking reference (PNR) and last name ready. Baggage rules vary by fare class—always check your e-ticket first."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Airline",
+        "Web Check-In",
+        "Baggage Allowance",
+        "Complaints & Claims"
+      ],
+      "rows": [
+        [
+          "**Air Canada**",
+          "[[Check In →|https://www.aircanada.com/home/ca/en/aco/checkin]]",
+          "[[Baggage Rules|https://www.aircanada.com/ca/en/aco/home/plan/baggage/checked.html]]",
+          "[[Claims / Feedback|https://www.aircanada.com/ca/en/aco/home/fly/customer-support.html]]"
+        ],
+        [
+          "**Air France**",
+          "[[Check In →|https://wwws.airfrance.ca/en/check-in]]",
+          "[[Baggage Rules|https://wwws.airfrance.ca/en/information/bagages/bagage-cabine-soute]]",
+          "[[Claims / Feedback|https://wwws.airfrance.ca/en/information/legal/reclamation]]"
+        ],
+        [
+          "**Air India**",
+          "[[Check In →|https://www.airindia.com/in/en/manage/web-checkin.html]]",
+          "[[Baggage Rules|https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html]]",
+          "[[Claims / Feedback|https://www.airindia.com/in/en/contact-us/customer-support-portal.html]]"
+        ],
+        [
+          "**British Airways**",
+          "[[Check In →|https://www.britishairways.com/travel/olcilandingpageauthreq/public/en_gb]]",
+          "[[Baggage Rules|https://www.britishairways.com/content/en/ca/information/baggage-essentials]]",
+          "[[Claims / Feedback|https://www.britishairways.com/content/en/ca/information/help-and-contacts/complaints-and-claims]]"
+        ],
+        [
+          "**Cathay Pacific**",
+          "[[Check In →|https://www.cathaypacific.com/cx/en_CA/manage-booking/check-in/check-in-now.html]]",
+          "[[Baggage Rules|https://www.cathaypacific.com/cx/en_CA/baggage.html]]",
+          "[[Claims / Feedback|https://www.cathaypacific.com/cx/en_CA/baggage/lost-and-damaged-baggage/baggage-claim-form.html]]"
+        ],
+        [
+          "**Delta Air Lines**",
+          "[[Check In →|https://www.delta.com/us/en/check-in-security/overview]]",
+          "[[Baggage Rules|https://www.delta.com/us/en/baggage/overview]]",
+          "[[Claims / Feedback|https://www.delta.com/us/en/need-help/overview]]"
+        ],
+        [
+          "**Emirates**",
+          "[[Check In →|https://www.emirates.com/english/manage-booking/online-check-in/]]",
+          "[[Baggage Rules|https://www.emirates.com/ca/english/before-you-fly/baggage/]]",
+          "[[Claims / Feedback|https://www.emirates.com/ca/english/help/forms/complaint/]]"
+        ],
+        [
+          "**Etihad Airways**",
+          "[[Check In →|https://www.etihad.com/en/manage/check-in]]",
+          "[[Baggage Rules|https://www.etihad.com/en/help/baggage-information/baggage-calculator]]",
+          "[[Claims / Feedback|https://www.etihad.com/en/help/share-feedback]]"
+        ],
+        [
+          "**IndiGo**",
+          "[[Check In →|https://www.goindigo.in/web-check-in.html]]",
+          "[[Baggage Rules|https://www.goindigo.in/baggage/baggage-allowance.html]]",
+          "[[Claims / Feedback|https://www.goindigo.in/contact-us/complaints.html]]"
+        ],
+        [
+          "**KLM**",
+          "[[Check In →|https://www.klm.ca/check-in]]",
+          "[[Baggage Rules|https://www.klm.ca/information/baggage/checked-baggage-allowance]]",
+          "[[Claims / Feedback|https://www.klm.com/contact/topic/refund-compensation/subtopic/complaint]]"
+        ],
+        [
+          "**Lufthansa**",
+          "[[Check In →|https://www.lufthansa.com/ca/en/online-check-in]]",
+          "[[Baggage Rules|https://www.lufthansa.com/ca/en/baggage-overview]]",
+          "[[Claims / Feedback|https://www.lufthansa.com/gb/en/feedback-past-flight]]"
+        ],
+        [
+          "**Qatar Airways**",
+          "[[Check In →|https://www.qatarairways.com/en/services-checking-in.html]]",
+          "[[Baggage Rules|https://www.qatarairways.com/en-ca/baggage.html]]",
+          "[[Claims / Feedback|https://www.qatarairways.com/en-ca/help.html]]"
+        ],
+        [
+          "**SAS (Scandinavian Airlines)**",
+          "[[Check In →|https://www.flysas.com/ca-en/checkin]]",
+          "[[Baggage Rules|https://www.flysas.com/ca-en/travel-info/baggage]]",
+          "[[Claims / Feedback|https://www.flysas.com/ca-en/support-information]]"
+        ],
+        [
+          "**Turkish Airlines**",
+          "[[Check In →|https://www.turkishairlines.com/en-int/flights/manage-booking/]]",
+          "[[Baggage Rules|https://www.turkishairlines.com/en-int/any-questions/free-baggage/]]",
+          "[[Claims / Feedback|https://feedback.turkishairlines.com/en/flight-selection]]"
+        ],
+        [
+          "**United Airlines**",
+          "[[Check In →|https://www.united.com/en/us/checkin]]",
+          "[[Baggage Rules|https://www.united.com/en/ca/fly/baggage.html]]",
+          "[[Claims / Feedback|https://www.united.com/en/us/customercare]]"
+        ],
+        [
+          "**Virgin Atlantic**",
+          "[[Check In →|https://www.virginatlantic.com/my-trips/check-in]]",
+          "[[Baggage Rules|https://www.virginatlantic.com/help]]",
+          "[[Claims / Feedback|https://help.virginatlantic.com/gb/en/contact-forms.html?webform=complaint]]"
+        ],
+        [
+          "**WestJet**",
+          "[[Check In →|https://checkin.westjet.com/]]",
+          "[[Baggage Rules|https://www.westjet.com/en-ca/baggage]]",
+          "[[Claims / Feedback|https://www.westjet.com/en-ca/contact/claims]]"
+        ]
+      ]
+    },
+    {
+      "type": "banner",
+      "text": "Flew recently? Share your experience on our **Airline Reviews** page to help fellow travelers!",
+      "anchor": "airline-reviews"
+    },
+    {
+      "type": "cta",
+      "text": "Need help choosing a destination or custom tour? Call us at [647-981-9070](tel:6479819070)"
+    }
+  ]
+}

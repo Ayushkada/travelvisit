@@ -1,0 +1,21 @@
+.footer { margin-top: 24px; background: var(--footer-bg); color: #b7c3d9; position: relative; overflow: hidden; }
+.footer::before { content: ""; position: absolute; inset: 0; background: radial-gradient(700px 260px at 85% -40px, color-mix(in srgb, var(--secondary) 30%, transparent), transparent 70%), radial-gradient(600px 260px at 5% 110%, color-mix(in srgb, var(--primary) 28%, transparent), transparent 70%); pointer-events: none; }
+.footer-inner { position: relative; max-width: 1320px; margin: 0 auto; padding: 52px clamp(14px, 3vw, 28px) 26px; }
+
+.footer-top { display: grid; grid-template-columns: minmax(240px, 1.5fr) repeat(auto-fit, minmax(150px, 1fr)); gap: 36px 40px; }
+.footer-logo { font-family: var(--font-heading); font-weight: 800; font-size: 1.25rem; letter-spacing: .02em; color: #fff; text-decoration: none; }
+.footer-brand p { margin: 10px 0 20px; max-width: 320px; line-height: 1.55; }
+.footer-col { display: flex; flex-direction: column; gap: 4px; }
+.footer-col h4 { color: #fff; font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 10px; }
+.footer-col a { color: #b7c3d9; text-decoration: none; font-size: .94rem; padding: 4px 0; width: fit-content; transition: color .15s, transform .2s var(--ease); }
+.footer-col a:hover { color: #fff; transform: translateX(3px); }
+
+.footer-bottom { margin-top: 40px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .12); display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; font-size: .86rem; }
+.to-top { display: inline-flex; align-items: center; gap: 8px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .16); color: #fff; padding: 8px 14px; border-radius: 999px; cursor: pointer; font-size: .85rem; font-weight: 600; transition: background-color .2s, transform .2s var(--ease); }
+.to-top:hover { background: rgba(255, 255, 255, .16); transform: translateY(-2px); }
+
+@media (max-width: 720px) {
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+}
